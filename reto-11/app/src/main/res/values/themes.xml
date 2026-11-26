@@ -1,0 +1,11 @@
+<resources>
+<style name="Base.Theme.ConversationAI" parent="Theme.Material3.Light.NoActionBar">
+<item name="colorPrimary">@color/teal</item>
+<item name="colorSecondary">@color/navy</item>
+<item name="android:fontFamily">sans</item>
+<item name="android:windowLightStatusBar">true</item>
+<item name="android:windowBackground">@color/background</item>
+<item name="android:colorAccent">@color/teal</item>
+</style>
+<style name="Theme.ConversationAI" parent="Base.Theme.ConversationAI"/>
+</resources>

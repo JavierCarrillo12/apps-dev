@@ -1,0 +1,147 @@
+<resources>
+<string name="app_name">ConversationAI</string>
+<string name="tagline">Practica situaciones reales. Aprende de cada respuesta.</string>
+<string name="setup_title">Tu próxima conversación</string>
+<string name="language">Idioma</string>
+<string name="level">Nivel MCER</string>
+<string name="scenario">Situación</string>
+<string name="custom_hint">Describe la situación que quieres practicar</string>
+<string name="demo">Modo de pruebas · respuestas locales</string>
+<string name="missing_key">Falta configurar GEMINI_API_KEY en local.properties. Puedes explorar el modo de pruebas.</string>
+<string name="real_mode">Gemini · conexión real</string>
+<string name="demo_badge">SIMULACIÓN · sin consumo de API</string>
+<string name="start">Iniciar conversación</string>
+<string name="required">Describe una situación antes de continuar.</string>
+<string name="finish">Finalizar conversación</string>
+<string name="finish_confirm">¿Finalizar y solicitar la evaluación de esta sesión?</string>
+<string name="cancel">Cancelar</string>
+<string name="yes_finish">Finalizar</string>
+<string name="input_hint">Escribe tu respuesta…</string>
+<string name="send">Enviar</string>
+<string name="mic">Micrófono</string>
+<string name="listening">Reconocimiento de voz abierto. Revisa la transcripción antes de enviarla.</string>
+<string name="voice_missing">No hay un servicio de reconocimiento de voz disponible. Puedes escribir tu respuesta.</string>
+<string name="voice_cancelled">Reconocimiento cancelado o sin resultados. Puedes volver a intentarlo.</string>
+<string name="voice_error">No se pudo reconocer la voz. Comprueba el servicio y sus permisos en Ajustes o escribe tu respuesta.</string>
+<string name="loading">Preparando respuesta…</string>
+<string name="retry">Reintentar solicitud</string>
+<string name="feedback">Ver retroalimentación</string>
+<string name="close">Cerrar</string>
+<string name="original">Respuesta original</string>
+<string name="corrections">Correcciones y sugerencias</string>
+<string name="corrected">Respuesta corregida</string>
+<string name="improved">Versión mejorada</string>
+<string name="correct">Correcto · sin errores identificados</string>
+<string name="suggestions">Sugerencias disponibles</string>
+<string name="errors_available">Correcciones disponibles</string>
+<string name="pending">Pendiente de análisis</string>
+<string name="results">Tu sesión, en perspectiva</string>
+<string name="estimate">Estimaciones orientativas sobre texto. No certifican el nivel ni evalúan pronunciación o fluidez oral.</string>
+<string name="not_evaluated">No evaluado</string>
+<string name="strengths">Fortalezas</string>
+<string name="areas">Aspectos por mejorar</string>
+<string name="frequent">Categorías identificadas · conteos locales</string>
+<string name="recommendations">Recomendaciones</string>
+<string name="review">Revisar conversación</string>
+<string name="new_session">Nueva conversación</string>
+<string name="home">Volver al inicio</string>
+<string name="empty_list">Sin evidencia suficiente.</string>
+<string name="short_session">Sesión breve: no hay suficiente evidencia para asignar puntuaciones.</string>
+<string name="stats">Respuestas: %1$d · Errores: %2$d</string>
+<string name="source">Entrada: %1$s</string>
+<string name="voice_source">voz transcrita (editable)</string>
+<string name="text_source">texto</string>
+<string name="error_label">Error</string>
+<string name="suggestion_label">Sugerencia opcional</string>
+<string name="not_located">Fragmento no localizado con seguridad; no se resaltó.</string>
+<string name="leave">¿Salir de la sesión? Se descartará la conversación en memoria.</string>
+<string name="limit">Límite de sesión: 30 respuestas. Finaliza para ver tu evaluación.</string>
+<string name="fixture">Caso de prueba para el próximo turno</string>
+<string name="fixture_help">Fixtures en inglés: experience work / I am agree / very good / work (dos apariciones). Son ejemplos deterministas, no análisis real.</string>
+<string name="error_missing_key">Falta la API key local. Regresa al inicio para usar el modo de pruebas.</string>
+<string name="error_quota">Cuota o frecuencia excedida (429). Espera y reintenta manualmente.</string>
+<string name="error_credentials">Credenciales rechazadas. Revisa la API key y sus restricciones.</string>
+<string name="error_model">Modelo no disponible. Revisa GEMINI_MODEL y el acceso en AI Studio.</string>
+<string name="error_server">Gemini no está disponible temporalmente. Puedes reintentar.</string>
+<string name="error_request">Gemini rechazó la solicitud. Revisa la configuración del modelo.</string>
+<string name="error_timeout">Se agotó el tiempo de espera. Puedes reintentar.</string>
+<string name="error_format">La respuesta no tiene el formato esperado o está incompleta. Puedes reintentar.</string>
+<string name="error_offline">No se pudo conectar. Revisa tu conexión y reintenta.</string>
+<string name="score_value">%1$s · %2$d / 100</string>
+<string name="category_grammar">Gramática</string>
+<string name="category_vocabulary">Vocabulario</string>
+<string name="category_spelling">Ortografía</string>
+<string name="category_sentence_structure">Estructura</string>
+<string name="category_naturalness">Naturalidad</string>
+<string name="score_accuracy">Precisión lingüística</string>
+<string name="score_naturalness">Naturalidad y coherencia</string>
+<string name="no_turns">Envía al menos una respuesta antes de finalizar.</string>
+<string name="return_results">Volver a resultados</string>
+<string-array name="languages">
+<item>Inglés</item>
+<item>Español</item>
+<item>Francés</item>
+<item>Alemán</item>
+<item>Italiano</item>
+<item>Portugués</item>
+</string-array>
+<string-array name="levels">
+<item>A1 · Principiante</item>
+<item>A2 · Básico</item>
+<item>B1 · Intermedio</item>
+<item>B2 · Intermedio avanzado</item>
+<item>C1 · Avanzado</item>
+<item>C2 · Dominio</item>
+</string-array>
+<string-array name="scenarios">
+<item>Entrevista laboral</item>
+<item>Restaurante</item>
+<item>Aeropuerto</item>
+<item>Hotel</item>
+<item>Universidad</item>
+<item>Compras</item>
+<item>Reunión de trabajo</item>
+<item>Conversación casual</item>
+<item>Conocer nuevas personas</item>
+<item>Atención al cliente</item>
+<item>Viaje y turismo</item>
+<item>Situación personalizada</item>
+</string-array>
+<string-array name="roles">
+<item>Entrevistador</item>
+<item>Camarero</item>
+<item>Agente de aeropuerto</item>
+<item>Recepcionista</item>
+<item>Compañero universitario</item>
+<item>Vendedor</item>
+<item>Colega</item>
+<item>Interlocutor</item>
+<item>Nueva amistad</item>
+<item>Agente de atención al cliente</item>
+<item>Guía turístico</item>
+<item>Interlocutor del escenario</item>
+</string-array>
+<string-array name="fixtures">
+<item>Sin errores</item>
+<item>Error gramatical</item>
+<item>Naturalidad opcional</item>
+<item>Múltiples correcciones</item>
+<item>Fragmento inexistente</item>
+<item>Segunda aparición repetida</item>
+<item>Error de conexión simulado</item>
+</string-array>
+<string name="history">Historial de conversaciones</string>
+<string name="history_empty">Todavía no tienes conversaciones guardadas.</string>
+<string name="active">En progreso</string>
+<string name="finished">Finalizada</string>
+<string name="history_count">Intervenciones: %1$d</string>
+<string name="open_conversation">Abrir conversación</string>
+<string name="continue_conversation">Continuar conversación</string>
+<string name="delete">Eliminar</string>
+<string name="delete_confirm">¿Deseas eliminar esta conversación? Esta acción no se puede deshacer.</string>
+<string name="history_failure">No se pudo leer el historial local. Puedes volver a intentarlo.</string>
+<string name="storage_failure">No se pudo guardar la conversación en el dispositivo. Revisa el espacio disponible antes de salir.</string>
+<string name="interrupted">Hay una solicitud pendiente. Pulsa Reintentar solicitud para enviarla manualmente.</string>
+<string name="home_saved">Volver al inicio. La conversación real se conserva en el historial.</string>
+<string name="logo_description">Logo oficial de ConversationAI</string>
+</resources>
